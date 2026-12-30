@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #263247; }
+.topbar { background: #243b65; color: white; padding: 24px 7%; }
+.topbar h1 { margin: 0 0 6px; font-size: 26px; }
+.topbar p { margin: 0; color: #dbe5f5; }
+.container { width: 92%; max-width: 1250px; margin: 28px auto; }
+.card { background: white; padding: 24px; margin-bottom: 24px; border-radius: 10px; box-shadow: 0 3px 14px #172b4d12; }
+h2 { margin: 0 0 20px; font-size: 21px; }
+.form-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+label { display: flex; flex-direction: column; gap: 7px; font-size: 14px; font-weight: bold; }
+input, select { width: 100%; padding: 11px; border: 1px solid #ccd4e0; border-radius: 6px; font-size: 14px; background: white; }
+input:focus, select:focus { outline: 2px solid #c5d8ff; border-color: #3867b4; }
+.actions { margin-top: 18px; display: flex; gap: 10px; }
+button { border: 0; border-radius: 6px; background: #315fa8; color: white; padding: 10px 16px; cursor: pointer; }
+button:hover { background: #244b88; }
+button.secondary { background: #697586; }
+button.delete { background: #c53d4b; padding: 7px 10px; }
+button.edit { background: #27836a; padding: 7px 10px; margin-right: 5px; }
+.message { margin: 12px 0 0; font-size: 14px; }
+.message.error { color: #c0392b; } .message.success { color: #168052; }
+.list-heading { display: flex; justify-content: space-between; }
+.list-heading p { margin-top: -12px; color: #6b7789; font-size: 13px; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; }
+.filters input { flex: 1; }
+.filters select { max-width: 220px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 950px; font-size: 13px; }
+th, td { padding: 12px 10px; border-bottom: 1px solid #e6eaf0; text-align: left; }
+th { background: #f0f4fa; color: #354a6b; }
+td { vertical-align: middle; }
+@media (max-width: 750px) { .form-grid { grid-template-columns: 1fr; } .filters { flex-direction: column; } .filters select { max-width: none; } .card { padding: 17px; } .topbar { padding: 20px 5%; } }

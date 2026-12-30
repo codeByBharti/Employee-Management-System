@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><h1>Employee Management</h1><p>Manage your employee records easily</p></div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 id="formHeading">Add New Employee</h2>
+      <form id="employeeForm">
+        <input type="hidden" id="editId">
+        <div class="form-grid">
+          <label>Full Name<input id="full_name" type="text" placeholder="Enter full name" required></label>
+          <label>Email<input id="email" type="email" placeholder="name@example.com" required></label>
+          <label>Phone Number<input id="phone" type="tel" maxlength="10" placeholder="10 digit number" required></label>
+          <label>Department
+            <select id="department" required>
+              <option value="">Select department</option><option>IT</option><option>HR</option><option>Finance</option><option>Marketing</option><option>Sales</option><option>Operations</option>
+            </select>
+          </label>
+          <label>Designation<input id="designation" type="text" placeholder="Enter designation" required></label>
+          <label>Joining Date<input id="joining_date" type="date" required></label>
+          <label>Salary (₹)<input id="salary" type="number" min="0" step="0.01" placeholder="Enter salary" required></label>
+        </div>
+        <div class="actions">
+          <button type="submit" id="saveButton">Add Employee</button>
+          <button type="button" class="secondary" id="cancelButton" hidden>Cancel Edit</button>
+        </div>
+        <p id="message" class="message"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-heading"><div><h2>Employee Records</h2><p id="employeeCount">Loading employees...</p></div></div>
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="Search by Employee ID or name">
+        <select id="departmentFilter"><option value="">All Departments</option><option>IT</option><option>HR</option><option>Finance</option><option>Marketing</option><option>Sales</option><option>Operations</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Employee ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Department</th><th>Designation</th><th>Joining Date</th><th>Salary</th><th>Actions</th></tr></thead>
+          <tbody id="employeeTable"><tr><td colspan="9">Loading...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
